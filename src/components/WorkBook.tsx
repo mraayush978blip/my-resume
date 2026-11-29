@@ -417,7 +417,7 @@ export function WorkList() {
               scale: 0.9 + i * 0.006,
               filter: 'brightness(0.75)',
               ease: 'none',
-              scrollTrigger: { trigger: next, start: 'top bottom', end: 'top 15%', scrub: true },
+              scrollTrigger: { trigger: next, start: 'top bottom', end: 'top 15%', scrub: 0.5 },
             }
           );
         });
@@ -428,7 +428,7 @@ export function WorkList() {
   );
 
   return (
-    <div ref={wrap} className="flex flex-col gap-[8vh] pb-[4vh]">
+    <div ref={wrap} className="flex flex-col gap-[38svh] pb-[10svh]">
       {projects.map((p, i) => (
         <article
           key={i}
