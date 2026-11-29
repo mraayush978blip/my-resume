@@ -1,21 +1,32 @@
 {
   "name": "aayush-sharma-portfolio",
-  "version": "2.0.0",
-  "description": "Aayush Sharma - Cyber Security & Full Stack Web Developer Portfolio",
-  "main": "index.html",
+  "private": true,
+  "version": "3.0.0",
+  "description": "Aayush Sharma — Full Stack Developer portfolio",
+  "type": "module",
   "scripts": {
-    "dev": "npx --yes serve . -l 3000",
-    "start": "npx --yes serve . -l 3000",
-    "serve": "npx --yes serve . -l 3000"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   },
-  "keywords": [
-    "portfolio",
-    "resume",
-    "cyber-security",
-    "web-developer",
-    "nextjs",
-    "react"
-  ],
   "author": "Aayush Sharma",
-  "license": "MIT"
+  "license": "MIT",
+  "dependencies": {
+    "@gsap/react": "^2.1.2",
+    "gsap": "^3.15.1",
+    "lenis": "^1.3.29",
+    "lucide-react": "^1.83.0",
+    "motion": "^12.43.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6"
+  }
 }
